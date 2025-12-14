@@ -1,0 +1,1272 @@
+<!-- Improvements: -->
+<!-- * Add Python Flask for backend. -->
+
+<!-- Bugs: -->
+<!-- * Other pages also scroll on Adoptables Page scrollTo(). -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://code.jquery.com/jquery-3.5.1.js"
+        integrity="sha256-QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+        integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous">
+    </script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous">
+    </script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Psyclub - The Psyducks' Lair</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row wrapper">
+            <div class="col-md-3 menu">
+                <h4 class="text-center">NAVI</h4>
+                <ul class="nav nav-pills mb-3 text-center" id="pills-tab" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="pills-homepage-tab" data-toggle="pill" href="#pills-homepage"
+                            role="tab" aria-controls="pills-homepage" aria-selected="true">Homepage</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="pills-adoptables-tab" data-toggle="pill" href="#pills-adoptables"
+                            role="tab" aria-controls="pills-adoptables" aria-selected="true">Adoptables</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="pills-requests-tab" data-toggle="pill" href="#pills-requests" role="tab"
+                            aria-controls="pills-requests" aria-selected="true">Request Forms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="pills-pushipuffs-tab" data-toggle="pill" href="#pills-pushipuffs"
+                            role="tab" aria-controls="pills-pushipuffs" aria-selected="true">Pushipuffs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="pills-pixel-tab" data-toggle="pill" href="#pills-pixel" role="tab"
+                            aria-controls="pills-pixel" aria-selected="true">Pixel Art</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="pills-avatars-tab" data-toggle="pill" href="#pills-avatars" role="tab"
+                            aria-controls="pills-avatars" aria-selected="true">Avatars</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="pills-buttons-tab" data-toggle="pill" href="#pills-buttons" role="tab"
+                            aria-controls="pills-buttons" aria-selected="true">Buttons</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="pills-signatures-tab" data-toggle="pill" href="#pills-signatures"
+                            role="tab" aria-controls="pills-signatures" aria-selected="true">Signatures</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="pills-treasure-tab" data-toggle="pill" href="#pills-treasure" role="tab"
+                            aria-controls="pills-treasure" aria-selected="true">Treasure Trove</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-7 content">
+                <h4 id="content-title">Homepage</h4>
+                <hr class="mt-0">
+                <div class="tab-content" id="pills-tabContent">
+                    <div class="tab-pane fade show active" id="pills-homepage" role="tabpanel"
+                        aria-labelledby="pills-homepage-tab">
+                        <h6>WELCOME TO PSYCLUB!</h6>
+                        <div class="text-center">
+                            <img src="./images/psy-gif.gif" alt="">
+                        </div>
+                        <div>
+                            <p class="mt-3">
+                                <h6>About Me</h6>
+                                Hey there, and welcome! You can call me Mia! I like to collect Plushies, Plates, Photos,
+                                Gumballs, Pearls, and pretty much anything that can be collected. If it's cute, then I'm
+                                probably collecting it. Send me your spare ones if you feel generous. I'm currently
+                                growing my Fassie Army again so feel free to help in any way you can! I also draw
+                                Adopties and make Pixel Arts, and you can see them right here. Just shoot me a mail if
+                                you want to buy one or ask for a Custom. :)
+                                <br>
+                                <br>
+                                I'm friendly (enough) and I don't really bite, so don't be afraid to MT or MM me. I
+                                ALWAYS respond, no matter how random the topic is. Try sending me a MM about pancakes
+                                and let's see what happens, lol.
+                                <br>
+                                <br>
+                                <div class="text-center">
+                                    <h6>Other Stuff</h6>
+                                    Name (again): Mia
+                                    <br>Gender: Female
+                                    <br>Birthday: April 2
+                                    <br>Age: 16 years old
+                                    <br>Nationality: Pinoy! Whoo!
+                                    <br>Interests:
+                                    <br>Anime, different languages, coding, drawing, chess, video games, and
+                                    BISHIES! :3
+                                    <br>
+                                    <br>
+                                    -----------------------------------------------------
+                                </div>
+                                <br>
+                                Soooo...yeah. That's it. If you wanna know more about me, you gotta talk to me (which
+                                ain't so hard). I think I rambled on for way too long now, so I'mma stop right here.
+                                Well then, later! :)
+                                <br>
+                                <br>
+                                WARNING: All of my Graphics are placed in this site. Don't try anything funny. If I see
+                                you using any of these without my permission, I'll have you REPORTED. I've now placed
+                                Watermarks on every single one of my Graphics (except for the ones given to me) so I
+                                hope that discourages your sticky fingers. Have a nice day.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-adoptables" role="tabpanel"
+                        aria-labelledby="pills-adoptables-tab">
+                        <div class="row justify-content-center mb-4">
+                            <div class="col-md-5 text-center">
+                                <a class="adopt-status" href="#open-commish">
+                                    <img src="./images/icons/status-open.svg" alt="">
+                                    <p>Open</p>
+                                </a>
+                            </div>
+                            <div class="col-md-5 text-center">
+                                <a class="adopt-status" href="#closed-commish">
+                                    <img src="./images/icons/status-closed.svg" alt="">
+                                    <p>Closed</p>
+                                </a>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="row" id="open-commish">
+                            <div class="col-md-12">
+                                <p class="text-center mb-1"><b>Open Commissions</b></p>
+                                <p class="text-center">Send me a mail for some commish!</p>
+                                <h6>Gummy Cats</h6>
+                                <div class="row justify-content-center mb-4">
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Blue Polka<br>(Standard)</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/gcKDt5qh/Gummy-Cat-1.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Devil</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/c44cpmXb/Gummy-Cat-2.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Christmas</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/Cx9HfVY3/Gummy-Cat-3.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Love</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/8PKbN6YP/Gummy-Cat-4.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Yellow<br>Stripes</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/MpnmTGk0/Gummy-Cat-5.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Hotdog<br>Sandwich</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/TwJrSLmx/Gummy-Cat-6.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Persona</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/pTHfqYmk/Gummy-Cat-7.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Black</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/JhJ3NdzG/Gummy-Cat-8.png" alt="">
+                                    </div>
+                                </div>
+                                <h6>Bunnies</h6>
+                                <div class="row justify-content-center mb-4">
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">White<br>(Standard)</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/cHLHxr20/Bunny-Original.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Heart</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/1t7zfy16/Bunny-With-Heart.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Angel</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/KjsgSn86/Bunny-Angel.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Devil</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/Y2XFWwzd/Bunny-Devil.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Chocolate</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/qMSC1XYn/Bunny-Chocolate.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Cupid</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/7ZzJdJ8R/Bunny-Cupid.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Earthly-and-Planty</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/tgHnjR94/Bunny-Earthly-and-Planty.png"
+                                            alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Furry</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/15fq0YWs/Bunny-Furry.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Ice Cream</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/85pF7yJ8/Bunny-Icecream.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Kovu</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/pTsmzDzm/Bunny-Kovu.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Link and Navi</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/6qST1tHw/Bunny-Link-and-Navi.png"
+                                            alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Midnight</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/h43JG1Kw/Bunny-Midnight.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Newth</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/DyJS44Zz/Bunny-Newth.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Panda</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/FsM7yFdV/Bunny-Panda.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Party</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/bw1d3X1c/Bunny-Party.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Rainbow</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/hGgvYC0J/Bunny-Rainbow.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Spring</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/k5cGPxjT/Bunny-Spring.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Valentine</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/J0945Knz/Bunny-Valentine.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Voodoo</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/904Q9sck/Bunny-Voodoo.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="row" id="closed-commish">
+                            <div class="col-md-12">
+                                <p class="text-center mb-1"><b>Closed Commissions</b></p>
+                                <p>They're closed now, but don't worry! I'll be making new and improved ones for you
+                                    guys. I
+                                    just got too lazy to continue coloring/costuming these. The bases were boring me to
+                                    death. x_x
+                                </p>
+                                <h6>Donuts</h6>
+                                <div class="row justify-content-center mb-4">
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Brown<br>(Standard)</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/rwwpTdrj/Donut-Brown.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Black</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/TY9PBjph/Donut-Black.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Bumblebee</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/j2hs0KqB/Donut-Bumblebee.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Cotton Candy</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/Q89HVWnn/Donut-Cotton-Candy.png"
+                                            alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Emmett</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/nLscs6TQ/Donut-Emmett.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Mimi</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/vBfYhfJY/Donut-Mimi.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Glasses</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/25Pjn2X9/Donut-Glasses.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Planet Earth</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/XY1YYVKb/Donut-Planet-Earth.png"
+                                            alt="">
+                                    </div>
+                                </div>
+                                <h6>Fluffees</h6>
+                                <div class="row justify-content-center mb-4">
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Pink<br>(Standard)</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/rwHqLfcy/Fluffee-Pink.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Mushroom</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/FR5mY172/Fluffee-Mushroom.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Ninja</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/N0rBGRf6/Fluffee-Ninja.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Purple</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/pLrP7gw1/Fluffee-Purple.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Sakura</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/ydmKcBRW/Fluffee-Sakura.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Thunder</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/D07TcDQ6/Fluffee-Thunder.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Winter</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/qqQdDLjT/Fluffee-Winter.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Yomi</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/Kc5FYGFH/Fluffee-Yomi.png" alt="">
+                                    </div>
+                                </div>
+                                <h6>Mittens</h6>
+                                <div class="row justify-content-center mb-4">
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Light Teal<br>(Standard)</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/h4MWB21F/Mittens-Light-Teal.png"
+                                            alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Black</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/B609qyz3/Mittens-Black.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Bloody</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/yx1MRRBr/Mittens-Bloody.png" alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Blue Tribe</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/j2MG4jSq/Mittens-Blue-Tribe.png"
+                                            alt="">
+                                    </div>
+                                </div>
+                                <h6>Mister Bears</h6>
+                                <div class="row justify-content-center mb-4">
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Bubble Gum<br>(Standard)</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/W40Cf81H/Mister-Bear-Bubble-Gum.png"
+                                            alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Christmas</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/76VcqL71/Mister-Bear-Christmas.png"
+                                            alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Pumpkin</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/0QxFgS62/Mister-Bear-Pumpkin.png"
+                                            alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Shadow</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/qqvFqdXP/Mister-Bear-Shadow.png"
+                                            alt="">
+                                    </div>
+                                    <div class="adopty-card">
+                                        <div class="overlay"></div>
+                                        <div class="text-overlay d-flex align-items-center justify-content-center">
+                                            <p class="m-0">Starry</p>
+                                        </div>
+                                        <img class="adopty" src="https://i.postimg.cc/d3NxTS5L/Mister-Bear-Starry.png"
+                                            alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" tab-pane fade" id="pills-requests" role="tabpanel"
+                        aria-labelledby="pills-requests-tab">
+                        <h6>ALL OF THEM REQUEST FORMS, YOU CAN FIND HERE!</h6>
+                        <div class="row request-card mt-3">
+                            <div class="col-md-4 request-name">
+                                <p class="m-0">
+                                    <h6 class="text-left">Pushipuffs</h6>
+                                    <i class="icon fa fa-dollar"></i>100K
+                                    <br>
+                                    <i class="icon fa fa-star"></i>250-300K
+                                </p>
+                            </div>
+                            <div class="col-md-8 request-details">
+                                <p class="m-0">
+                                    Fur Color (transparent): ____
+                                    <br><br>
+                                    <b>ADD-ON</b> (optional 5K+)
+                                    <br>Body Pattern: ____
+                                    <br>Costume Design: ____
+                                    <br>
+                                </p>
+                                <small class="d-inline-block mt-3"><i>*No costumes and accessories.</i></small>
+                            </div>
+                        </div>
+                        <div class="row request-card mt-3">
+                            <div class="col-md-4 request-name">
+                                <p class="m-0">
+                                    <h6 class="text-left">Avatar / Button</h6>
+                                    <i class="icon fa fa-dollar"></i>50-150K
+                                </p>
+                            </div>
+                            <div class="col-md-8 request-details">
+                                <p class="m-0">
+                                    Type: (avatar/button)
+                                    <br>Name: ____
+                                    <br>Image: ____
+                                    <br>Animation: (yes/no)
+                                    <br>Other: ____
+                                    <br>
+                                </p>
+                                <small class="d-inline-block mt-3"><i>*If there's a specific border or animation you'd
+                                        like, please include it in 'Other'.</i></small>
+                            </div>
+                        </div>
+                        <p class="mt-4">
+                            Okay, so all you have to do is copy the Request Form of the Adopty you want, and
+                            paste
+                            it in the mail you'll be sending me. Once you finish filling them up, send! The
+                            request
+                            should be done within 48 hours, so if I haven't finished by that time, I probably
+                            didn't get
+                            your order.
+                            <br><br>
+                            NOTE: Type your answers AFTER the colons, NOT within the parentheses. I've put
+                            colors in
+                            there so you guys would know which part is which. ._.
+                        </p>
+                    </div>
+                    <div class="tab-pane fade" id="pills-pushipuffs" role="tabpanel"
+                        aria-labelledby="pills-pushipuffs-tab">
+
+                        <h6>Pushipuffs I've sold!</h6>
+                        <p>
+                            Owners and profit gained are written in my blog called 'SOLD Pushipuffs! (:'
+                        </p>
+                        <p class="text-center m-0"><b>Batch #1</b></p>
+                        <div class="row justify-content-center">
+                            <img src="https://i.postimg.cc/ZnWf6cvR/Pushipuff-Batch-1.png">
+                        </div>
+                        <br>
+                        <p class="text-center m-0"><b>Batch #2</b></p>
+                        <div class="row justify-content-center">
+                            <img src="https://i.postimg.cc/ZnXwHd6L/Pushipuff-Batch-2.png">
+                        </div>
+                        <br>
+                        <p class="text-center m-0"><b>Batch #3</b></p>
+                        <div class="row justify-content-center">
+                            <img src="https://i.postimg.cc/tRcvpL8V/Pushipuff-Batch-3.png">
+                        </div>
+                        <br>
+                        <h6>Variation List</h6>
+                        <div class="row justify-content-center">
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Blue</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/59sprzqg/Pushipuff-Blue.png" alt="">
+                            </div>
+                        </div>
+                        <p class="text-center"><b>The Base and the beginning of many good things.</b></p>
+                        <div class="row justify-content-center">
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Angel</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/N08kk2j1/Pushipuff-Angel.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Angel 2.0</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/hGR0m1cD/Pushipuff-Angel-2-0.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Arcanine</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/ZRTF7YWX/Pushipuff-Arcanine.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Bee</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/j5Z6GVN2/Pushipuff-Bee.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Breeze</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/L6hvFsxp/Pushipuff-Breeze.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Bug</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/FHLZ1BtC/Pushipuff-Bug.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Chocolate</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/yY5j1zGS/Pushipuff-Chocolate.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Dark Fairy</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/kGGNCjFc/Pushipuff-Dark-Fairy.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Devil</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/yxGm8FLz/Pushipuff-Devil.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Grim Reaper</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/8kXB4SNn/Pushipuff-Grim-Reaper.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Heart</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/DyWQYMzf/Pushipuff-Heart.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Honey</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/wTS5KQtX/Pushipuff-Honey.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Ice Fairy</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/vZfrGx9p/Pushipuff-Ice-Fairy.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Midnight</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/vmyWT8tD/Pushipuff-Midnight.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Monster</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/SKGcM0gd/Pushipuff-Monster.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Native</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/bJNk06Mh/Pushipuff-Native.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Neon</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/k418TQ3t/Pushipuff-Neon.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Panda</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/QCF7wFhY/Pushipuff-Panda.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Pikachu</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/QCv73jM8/Pushipuff-Pikachu.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Punk</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/MKjRYfsv/Pushipuff-Punk.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Rainbow</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/sgdWHf8K/Pushipuff-Rainbow.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Shiny</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/NGnmTkk3/Pushipuff-Shineh.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Sleepy</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/cLRnpyGW/Pushipuff-Sleepy.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Spring</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/Pqdwh3dw/Pushipuff-Spring.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Starry</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/25TB5Q5X/Pushipuff-Starry.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Strawberry</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/Hxx88rcW/Pushipuff-Strawberry.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Sea</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/pr59k3Jg/Pushipuff-Sunny-Sea.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Thunder</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/wvGyX9LX/Pushipuff-Thunder.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Toy</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/pX8CLSMG/Pushipuff-Toy.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Underwater</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/YjcvP8Xj/Pushipuff-Underwater.png"
+                                    alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Winter</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/7PjXDkdJ/Pushipuff-Winter.png" alt="">
+                            </div>
+                            <div class="pushipuff-card">
+                                <div class="overlay"></div>
+                                <div class="text-overlay d-flex align-items-center justify-content-center">
+                                    <p class="m-0">Witch</p>
+                                </div>
+                                <img class="variation" src="https://i.postimg.cc/v84XpBqd/Pushipuff-Witch.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-pixel" role="tabpanel" aria-labelledby="pills-pixel-tab">
+                        <h6 class="mb-3">Pixel art made by yours truly~</h6>
+                        <p class="text-center mb-1"><b>Empty Jars</b></p>
+                        <div class="row justify-content-center mb-4">
+                            <img src="https://i.postimg.cc/pXzbmfNC/Empty-Colored-Jar-A.png" alt="">
+                            <img src="https://i.postimg.cc/nhx8BXpJ/Empty-Colored-Jar-B.png" alt="">
+                        </div>
+                        <p class="text-center mb-1"><b>Animal Jars</b></p>
+                        <div class="row justify-content-center mb-4">
+                            <img src="https://i.postimg.cc/JtwxwHP4/Colored-Jar-Bunny.gif" alt="">
+                            <img src="https://i.postimg.cc/zD9YDdQ3/Colored-Jar-Duck.gif" alt="">
+                            <img src="https://i.postimg.cc/jqWrbVZG/Colored-Jar-Snake.png" alt="">
+                        </div>
+                        <p class="text-center mb-1"><b>Mini Jars</b></p>
+                        <div class="row justify-content-center mb-4">
+                            <img src="https://i.postimg.cc/XqBLDkKz/Bat-in-a-Jar.gif" alt="">
+                            <img src="https://i.postimg.cc/Cxs3Nwxf/Dog-in-a-Jar.gif" alt="">
+                            <img src="https://i.postimg.cc/7LPptj5t/Penguin-in-a-Jar.gif" alt="">
+                        </div>
+                        <p class="text-center mb-1"><b>Bean Animals</b></p>
+                        <div class="row justify-content-center mb-4">
+                            <img src="https://i.postimg.cc/Jh8FDv34/Bean-Cow.png" alt="">
+                            <img src="https://i.postimg.cc/0yD3NPwB/Bean-Dog.png" alt="">
+                            <img src="https://i.postimg.cc/TwYHQbHz/Bean-Dragon.png" alt="">
+                            <img src="https://i.postimg.cc/YSxs1R8N/Bean-Easter-Bunny.png" alt="">
+                            <img src="https://i.postimg.cc/4dL203Dm/Bean-Pig.png" alt="">
+                        </div>
+                        <p class="text-center mb-1"><b>Cupcakes</b></p>
+                        <div class="row justify-content-center mb-4">
+                            <img src="https://i.postimg.cc/wTfJsmht/Cupcake-Base-1.png" alt="">
+                            <img src="https://i.postimg.cc/Fss3RZJ5/Cupcake-Base-2.png" alt="">
+                        </div>
+                        <p class="text-center mb-1"><b>Puppy Hairpin</b></p>
+                        <div class="row justify-content-center mb-4">
+                            <img src="https://i.postimg.cc/mZV10Hpd/Doggy-Hair-Accessory-Mister-Blue.png" alt="">
+                            <img src="https://i.postimg.cc/X7JB3YTn/Doggy-Hair-Accessory-Holiday.png" alt="">
+                            <img src="https://i.postimg.cc/6qH7RkGs/Doggy-Hair-Accessory-Pinkee.png" alt="">
+                        </div>
+                        <p class="text-center mb-1"><b>Chubby Bunny</b></p>
+                        <div class="row justify-content-center mb-4">
+                            <div class="col-md-11 text-center">
+                                <img src="https://i.postimg.cc/W1Ynjy9H/Chubby-Bunny-Blue.png" alt="">
+                                <img src="https://i.postimg.cc/RZZRkmTt/Chubby-Bunny-Brown.png" alt="">
+                                <img src="https://i.postimg.cc/TPZJ5Dvj/Chubby-Bunny-Green.png" alt="">
+                                <img src="https://i.postimg.cc/sX79Yg3k/Chubby-Bunny-Orange.png" alt="">
+                                <img src="https://i.postimg.cc/FKfxKx8s/Chubby-Bunny-Purple.png" alt="">
+                                <img src="https://i.postimg.cc/qqGsFDhQ/Chubby-Bunny-Red.png" alt="">
+                                <img src="https://i.postimg.cc/DfQPm0js/Chubby-Bunny-Yellow.png" alt="">
+                                <img src="https://i.postimg.cc/mk438WDt/Chubby-Bunny-White.png" alt="">
+                            </div>
+                        </div>
+                        <p class="text-center mb-1"><b>Miscellany</b></p>
+                        <div class="row justify-content-center mb-4">
+                            <img src="https://i.postimg.cc/Yq5rV27n/Snow-Rabbit.png" alt="">
+                        </div>
+                        <div class="row justify-content-center mb-4">
+                            <img src="https://i.postimg.cc/YCQrwcqp/Penguins-yoo.gif" alt="">
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-avatars" role="tabpanel" aria-labelledby="pills-avatars-tab">
+                        <p class="text-center mt-1">So I learned how to make avatars.</p>
+                        <p class="text-center mb-1"><b>My Creations</b></p>
+                        <div class="row justify-content-center">
+                            <div class="col-md-10 text-center">
+                                <img class="avatars" src="https://i.postimg.cc/Lsb2tmx3/American-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/wMKzr08t/Angel-Cupcake-avatar-Angel.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/KjnbhBx0/Angel-Oglue-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/FFcNS530/Angel-Sindi-avatar-Angel.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/k5zPVf5j/Anis-avatar-Party.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/J4Lmc65v/Armoured-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/yYyKfmfd/Balloonimal-avatar-with-Animation-Mia.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/wjWpz6YY/Bee-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/YShwqJtG/Bee-Rusty-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/kgMmL2Zy/Bitty-avatar-Courtney.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/gcvbJybD/Black-Damaged-avatar-with-Animation-Hibi.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Ss9FcC2m/Blissaur-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Vv9xVwWT/Blue-Silkie-avatar-Em.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/7Yw8TCxy/Breeze-Nino-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/QxmLgXtK/Bug-Tasi-avatar-with-Animation-Rye.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/cLLpXVg9/Candy-Willa-avatar-Brit.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/2S9PJ2nz/Cartoon-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/3wPzrNLV/Chibi-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/8CFqVMbL/Chibi-Newth-avatar-Party.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/d1rphFp1/Chili-Cheese-Fries-avatar-Gummi.gif" alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/PJHcZcnM/Chocolate-Chip-Gumball-with-Animation-Lars.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/6qhPh09x/Chocolate-Troit-avatar-with-Animation-Liz.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/4NJqxr5f/Devil-Pushipuff-avatar-with-Animation-Hibi.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Vs921YXZ/Devil-Justin-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/02c3McWp/Dragon-Gonk-Plushie-avatar-Rue.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/4xy0zVqj/Easter-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/rwHPgzLs/Eleka-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/cJ85zZsm/Enya-avatar-with-Animation-Yuki.gif" alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/RF5b58hz/Giant-Lati-Plushie-avatar-Mia.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/sXYHVcGG/Gummi-Blue-Blueberry.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Wp7YC5PQ/Gummy-Carrot-avatar-Rue.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/2889Dnk3/Handmade-Grape-Jam-avatar-Gummi.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Hn3SMk2p/Headless-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/kG71DbW1/Heavy-avatar-Gummi.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/gkSSkrjs/Hobo-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/bwZ6G82h/Icecream-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/htN2Tw97/Ice-Fairy-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/G2CzSygL/Infinite-Obedience-avatar-Rona.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/qqBwpddW/Ingi-avatar-Rue.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/ydynq82F/Ingi-avatar-Rue-2.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/nVTT0M4x/Legendary-avatar-Stella.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/g0vHR0zf/Libra-avatar-Celina.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/8C8bjvSR/Luffley-avatar-Celina.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/RF4QTzqq/Mia-avatar-Mia.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/W38mWfJ8/Minipet-Decadal-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/rsp1vC1k/Minipet-Doyle-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/SRt6q2dz/Minipet-Figaro-avatar-Sammi.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/dQWmGpFt/Minipet-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/GhHPKK3P/Minipet-Willa-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/NfS6zXL3/Moonlight-Zola-avatar-Jam.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/QMkcCnSD/Obese-Fairy-avatar-Gummi.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/B6SHKcwK/Party-Kaala-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/XJsFcGTD/Party-Zoink-avatar-Party.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Gt9DM3R3/Perfume-Heaven-avatar-Mia.png"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/WpfgdZmd/Pink-Cotton-Candy-avatar-Celina.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Fsdc3KGD/Pink-Gummi-avatar-Stella.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/02TSfqBx/Plushie-Mia-avatar-Mia.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/RZwHpbkt/Princess-Phanty-Plushie-avatar-Sammi.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/5t1FhSJR/Pudine-avatar-Brit.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Bvg14PQQ/Rainbow-Newth-avatar-Mags.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/W31q3phm/Red-Bunns-avatar-with-Animation-Lia.gif" alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/4xvYQHcb/Reu-avatar-with-Animation-Yuki.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/DfD4vTFs/Schnoodle-avatar-Gummi.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/kXb6DpXH/Soleo-avatar-Rue.gif" alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/d1f3V2Mv/Splatter-Zoink-with-Animation-Lauren.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/P5nLDQC5/Splatter-Figaro-avatar-Coco.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/GpcH73J0/Spring-Chibs-avatar-with-Animation-Crystal.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/R0XqjrXW/Spring-Pig-Plushie-avatar-Mags.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/76hb4BWm/Sugar-Pearl-avatar-Celina.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Z0tqrJKM/Toadling-avatar-Rue.gif" alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/v8p7P94p/Valentine-Fasoro-avatar-with-Animation-Mia.gif"
+                                    alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/056ddZyY/Valentines-Newth-avatar-Mags.gif" alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/4NV6jdtn/Wardrobe-Fairy-Gumball-avatar-Celina.gif" alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/pLvfvHYC/Wardrobe-Fairy-Pearl-avatar-Celina.gif" alt="">
+                                <img class="avatars"
+                                    src="https://i.postimg.cc/Pqr1LQ78/White-Basil-avatar-with-Animation-Saint.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/FHxjsBT4/Winter-Newth-avatar-Mags.gif"
+                                    alt="">
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="row justify-content-center">
+                            <div class="col-md-10 text-center">
+                                <img class="avatars" src="https://i.postimg.cc/3wHgKHX9/Nickel-s-MD-avatar-Party.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/8cFFRydj/Rona-s-MD-avatar-Rona.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/90vDJG11/Rona-s-MD-avatar-2-Rona.gif"
+                                    alt="">
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="row justify-content-center">
+                            <div class="col-md-10 text-center">
+                                <img class="avatars" src="https://i.postimg.cc/mD1RVKqf/Aizen-avatar-Mia.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/gj6JXxdh/Ulquiorra-avatar-Mia.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/rsbr76y1/Pikachu-avatar-Mia.gif" alt="">
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="row justify-content-center">
+                            <div class="col-md-10 text-center">
+                                <img class="avatars" src="https://i.postimg.cc/1XWHtYmX/Jon-Snow-avatar-Mia.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/CxnNhNWM/Leo-avatar-Yuki.gif" alt="">
+                                <img class="avatars" src="https://i.postimg.cc/9FMbSVb7/Leo-avatar-Hibi-Edited.gif"
+                                    alt="">
+                                <img class="avatars" src="https://i.postimg.cc/Gh5KnNgS/Leo-avatar-Hibi.gif" alt="">
+                            </div>
+                        </div>
+                        <hr>
+                        <h6 class="mt-3">Border List</h6>
+                        <div class="row justify-content-center">
+                            <img class="borders" src="https://i.postimg.cc/65VztBqQ/Avvie-Borders-1.png" alt="">
+                        </div>
+                        <div class="row justify-content-center">
+                            <img class="borders" src="https://i.postimg.cc/hPRMkXSw-/Avvie-Borders-2.png" alt="">
+                        </div>
+                        <div class="row justify-content-center">
+                            <img class="borders" src="https://i.postimg.cc/W1284xqw/Avvie-Borders-3.png" alt="">
+                        </div>
+                        <div class="row justify-content-center">
+                            <img class="borders" src="https://i.postimg.cc/pLqZ5kDb/Avvie-Borders-4.png" alt="">
+                        </div>
+                        <!-- <div class="row justify-content-center">
+                            <img class="borders" src="https://i.postimg.cc/mrkSYMwc/Avvie-Borders-5.png" alt="">
+                        </div> -->
+                    </div>
+                    <div class="tab-pane fade" id="pills-buttons" role="tabpanel" aria-labelledby="pills-buttons-tab">
+                        <p class="text-center mt-1">And I also learned how to make buttons.</p>
+                        <p class="text-center mb-1"><b>Tutorial Button</b></p>
+                        <div class="row justify-content-center mb-3">
+                            <img src="https://i.postimg.cc/X7fjRSvn/Testing-Button.gif" alt="">
+                        </div>
+                        <p class="text-center mb-1"><b>My Creations</b></p>
+                        <div class="row justify-content-center">
+                            <img src="https://i.postimg.cc/wj9qHftL/Twins-Button-with-Animation.gif" alt="">
+                            <img src="https://i.postimg.cc/vHF82HbP/Mudkip-Button-with-Animation.gif" alt="">
+                            <img src="https://i.postimg.cc/3rDJZD54/Infinite-Obedience-Buttons-Rona.gif" alt="">
+                            <img src="https://i.postimg.cc/Y0gr2Tff/First-Button-EVER-FAIL.png" alt="">
+                        </div>
+                        <hr>
+                        <h6 class="mt-3">Border List</h6>
+                        <div class="row justify-content-center">
+                            <img class="borders" src="https://i.postimg.cc/Nj60dPdS/Button-Borders.png" alt="">
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-signatures" role="tabpanel"
+                        aria-labelledby="pills-signatures-tab">
+                        <p class="text-center">And finally, them signatures! :D</p>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/fRsrr13n/Ahri-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/gkFSx1HX/Riven-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/2yBQkjKc/Fiora-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/4NV0wXxQ/Daenerys-Targaryen.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/wjF0bM8L/Tyrion-Lannister.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/qRFcH6j6/Ichigo-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/BbDmhC4n/Rukia-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/ZY92B8kg/Gin-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/FKRDtvNq/Ulqui-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/q75Q4F77/Yui-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/Qdjfb5Pj/Saito-Hajime-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/2SxKRTvq/Natsu-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/zBythrQW/Pikachu-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/cHPDMzqz/Random-Siggy-2.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/4nkzmkCJ/Happy-Easter-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/8krXPTMg/Sad-Boi-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/c1VjQv0J/Fantasy-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/kXQjKwTj/The-Carnival-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/FsLpmGtr/Ai-Hime-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/9XSbvKng/Aizen-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/525mQ0ND/Grimmy-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/BnfgvDsx/Hitsugaya-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/76ZXkk4d/Yuno-Siggy.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/Y9DR2sq9/Mia-Siggy-1.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/C5ZNRsz4/Random-Siggy-1.png" alt="">
+                        </div>
+                        <div class="siggy-card">
+                            <img src="https://i.postimg.cc/d3z9rZCc/Rona-Siggy.png" alt="">
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-treasure" role="tabpanel" aria-labelledby="pills-treasure-tab">
+                        <div class="row"></div>
+                        <div class="col-md-12 text-center">
+                            <h6>Nothing here yet!</h6>
+                            <i class="fa fa-wrench fa-4x mb-1"></i>
+                            <p>Page under construction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row footer justify-content-center">
+            <p>Layout made by <span>Yours Truly</span>.</p>
+        </div>
+    </div>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
